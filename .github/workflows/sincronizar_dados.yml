@@ -1,0 +1,32 @@
+name: Sincronizar dados IA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '*.xlsx'
+      - sincronizar_dados.py
+      - .github/workflows/sincronizar_dados.yml
+permissions:
+  contents: write
+concurrency:
+  group: dados-ia
+  cancel-in-progress: false
+jobs:
+  exportar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas openpyxl
+      - run: python sincronizar_dados.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados_ia
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualizar dados IA"
+            git push
+          fi
