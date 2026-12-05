@@ -1,0 +1,109 @@
+[
+  {
+    "arquivo": "Fornecedor.xlsx",
+    "aba": "Fornecedor",
+    "linhas": 6681,
+    "colunas": 10,
+    "partes": [
+      "base_01_aba_01_parte_0001.csv",
+      "base_01_aba_01_parte_0002.csv",
+      "base_01_aba_01_parte_0003.csv",
+      "base_01_aba_01_parte_0004.csv",
+      "base_01_aba_01_parte_0005.csv",
+      "base_01_aba_01_parte_0006.csv",
+      "base_01_aba_01_parte_0007.csv"
+    ],
+    "observacao": "Linhas originais sem cabeçalho artificial; valores armazenados no Excel."
+  },
+  {
+    "arquivo": "projeto Paracatu.xlsx",
+    "aba": "DRE",
+    "linhas": 3073,
+    "colunas": 16,
+    "partes": [
+      "base_02_aba_01_parte_0001.csv",
+      "base_02_aba_01_parte_0002.csv",
+      "base_02_aba_01_parte_0003.csv",
+      "base_02_aba_01_parte_0004.csv"
+    ],
+    "observacao": "Linhas originais sem cabeçalho artificial; valores armazenados no Excel."
+  },
+  {
+    "arquivo": "projeto Paracatu.xlsx",
+    "aba": "RECEBIMENTOS",
+    "linhas": 25,
+    "colunas": 3,
+    "partes": [
+      "base_02_aba_02_parte_0001.csv"
+    ],
+    "observacao": "Linhas originais sem cabeçalho artificial; valores armazenados no Excel."
+  },
+  {
+    "arquivo": "projeto Paracatu.xlsx",
+    "aba": "RECEITA E CMV",
+    "linhas": 48583,
+    "colunas": 23,
+    "partes": [
+      "base_02_aba_03_parte_0001.csv",
+      "base_02_aba_03_parte_0002.csv",
+      "base_02_aba_03_parte_0003.csv",
+      "base_02_aba_03_parte_0004.csv",
+      "base_02_aba_03_parte_0005.csv",
+      "base_02_aba_03_parte_0006.csv",
+      "base_02_aba_03_parte_0007.csv",
+      "base_02_aba_03_parte_0008.csv",
+      "base_02_aba_03_parte_0009.csv",
+      "base_02_aba_03_parte_0010.csv",
+      "base_02_aba_03_parte_0011.csv",
+      "base_02_aba_03_parte_0012.csv",
+      "base_02_aba_03_parte_0013.csv",
+      "base_02_aba_03_parte_0014.csv",
+      "base_02_aba_03_parte_0015.csv",
+      "base_02_aba_03_parte_0016.csv",
+      "base_02_aba_03_parte_0017.csv",
+      "base_02_aba_03_parte_0018.csv",
+      "base_02_aba_03_parte_0019.csv",
+      "base_02_aba_03_parte_0020.csv",
+      "base_02_aba_03_parte_0021.csv",
+      "base_02_aba_03_parte_0022.csv",
+      "base_02_aba_03_parte_0023.csv",
+      "base_02_aba_03_parte_0024.csv",
+      "base_02_aba_03_parte_0025.csv",
+      "base_02_aba_03_parte_0026.csv",
+      "base_02_aba_03_parte_0027.csv",
+      "base_02_aba_03_parte_0028.csv",
+      "base_02_aba_03_parte_0029.csv",
+      "base_02_aba_03_parte_0030.csv",
+      "base_02_aba_03_parte_0031.csv",
+      "base_02_aba_03_parte_0032.csv",
+      "base_02_aba_03_parte_0033.csv",
+      "base_02_aba_03_parte_0034.csv",
+      "base_02_aba_03_parte_0035.csv",
+      "base_02_aba_03_parte_0036.csv",
+      "base_02_aba_03_parte_0037.csv",
+      "base_02_aba_03_parte_0038.csv",
+      "base_02_aba_03_parte_0039.csv",
+      "base_02_aba_03_parte_0040.csv",
+      "base_02_aba_03_parte_0041.csv",
+      "base_02_aba_03_parte_0042.csv",
+      "base_02_aba_03_parte_0043.csv",
+      "base_02_aba_03_parte_0044.csv",
+      "base_02_aba_03_parte_0045.csv",
+      "base_02_aba_03_parte_0046.csv",
+      "base_02_aba_03_parte_0047.csv",
+      "base_02_aba_03_parte_0048.csv",
+      "base_02_aba_03_parte_0049.csv"
+    ],
+    "observacao": "Linhas originais sem cabeçalho artificial; valores armazenados no Excel."
+  },
+  {
+    "arquivo": "projeto Paracatu.xlsx",
+    "aba": "Compras fornecedor",
+    "linhas": 494,
+    "colunas": 13,
+    "partes": [
+      "base_02_aba_04_parte_0001.csv"
+    ],
+    "observacao": "Linhas originais sem cabeçalho artificial; valores armazenados no Excel."
+  }
+]
